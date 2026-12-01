@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Blossom V4 Theme
 // @namespace    blossom-v4.shellshock.theme
-// @version      4.0.10
+// @version      4.0.11
 // @description  Revamped Blossom V3 for today's Shell Shockers: black and pink menus over cherry blossom art, a pink HUD and "You blossomed" kill messages. CSS only.
 // @author       Virojet (Blossom V2 and V3 by ThatOneGuySS)
 // @license      MIT
@@ -10,86 +10,83 @@
 // @downloadURL  https://raw.githubusercontent.com/Virojet/Shell-Shockers-Blossom-V4-Theme/main/Shell-Shockers-Blossom-V4.user.js
 // @updateURL    https://raw.githubusercontent.com/Virojet/Shell-Shockers-Blossom-V4-Theme/main/Shell-Shockers-Blossom-V4.user.js
 // @icon         data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3QgeD0iMiIgeT0iMiIgd2lkdGg9IjYwIiBoZWlnaHQ9IjYwIiByeD0iMTQiIGZpbGw9IiMxMTEiIHN0cm9rZT0iI2Y5YjViNSIgc3Ryb2tlLXdpZHRoPSIzIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMzEgMzQpIj48ZyBpZD0icCI+PHBhdGggZD0iTTAtM0MtOC03LTEyLTE3LTctMjMtNC0yNi0yLTI0IDAtMjAgMi0yNCA0LTI2IDctMjMgMTItMTcgOC03IDAtM1oiIGZpbGw9IiNmOWI1YjUiIHN0cm9rZT0iIzViMTczMCIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTAtN1YtMTYiIHN0cm9rZT0iI2ZlYzVlNSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48L2c+PHVzZSBocmVmPSIjcCIgdHJhbnNmb3JtPSJyb3RhdGUoNzIpIi8+PHVzZSBocmVmPSIjcCIgdHJhbnNmb3JtPSJyb3RhdGUoMTQ0KSIvPjx1c2UgaHJlZj0iI3AiIHRyYW5zZm9ybT0icm90YXRlKDIxNikiLz48dXNlIGhyZWY9IiNwIiB0cmFuc2Zvcm09InJvdGF0ZSgyODgpIi8+PGNpcmNsZSByPSI1LjUiIGZpbGw9IiM1YjE3MzAiIHN0cm9rZT0iI2ZlYzVlNSIgc3Ryb2tlLXdpZHRoPSIyIi8+PC9nPjxwYXRoIGQ9Ik01MCA5YzQgMCA2IDMgNSA2LTMgMS02LTEtNS02WiIgZmlsbD0iI2ZlYzVlNSIgc3Ryb2tlPSIjNWIxNzMwIiBzdHJva2Utd2lkdGg9IjEuNSIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjwvc3ZnPg==
-// @match        https://shellshock.io/*
-// @match        https://www.shellshock.io/*
-// @match        https://new.shellshock.io/*
-// @match        https://shellgame.me/*
-// @match        https://www.shellgame.me/*
-// @match        https://algebra.best/*
-// @match        https://algebra.vip/*
-// @match        https://biologyclass.club/*
-// @match        https://deadlyegg.com/*
-// @match        https://deathegg.world/*
-// @match        https://eggboy.club/*
-// @match        https://eggboy.xyz/*
-// @match        https://eggcombat.com/*
-// @match        https://egg.dance/*
-// @match        https://eggfacts.fun/*
-// @match        https://egghead.institute/*
-// @match        https://eggisthenewblack.com/*
-// @match        https://eggsarecool.com/*
-// @match        https://geometry.best/*
-// @match        https://geometry.monster/*
-// @match        https://geometry.pw/*
-// @match        https://geometry.report/*
-// @match        https://hardboiled.life/*
-// @match        https://hardshell.life/*
-// @match        https://humanorganising.org/*
-// @match        https://mathactivity.xyz/*
-// @match        https://mathactivity.club/*
-// @match        https://mathdrills.info/*
-// @match        https://mathdrills.life/*
-// @match        https://mathfun.rocks/*
-// @match        https://mathgames.world/*
-// @match        https://math.international/*
-// @match        https://mathlete.fun/*
-// @match        https://mathlete.pro/*
-// @match        https://overeasy.club/*
-// @match        https://risenegg.com/*
-// @match        https://scrambled.tech/*
-// @match        https://scrambled.today/*
-// @match        https://scrambled.us/*
-// @match        https://scrambled.world/*
-// @match        https://shellshockers.club/*
-// @match        https://shellshockers.life/*
-// @match        https://shellshockers.site/*
-// @match        https://shellshockers.us/*
-// @match        https://shellshockers.world/*
-// @match        https://shellshockers.xyz/*
-// @match        https://shellsocks.com/*
-// @match        https://softboiled.club/*
-// @match        https://urbanegger.com/*
-// @match        https://violentegg.club/*
-// @match        https://violentegg.fun/*
-// @match        https://yolk.best/*
-// @match        https://yolk.life/*
-// @match        https://yolk.rocks/*
-// @match        https://yolk.tech/*
-// @match        https://yolk.quest/*
-// @match        https://yolk.today/*
-// @match        https://zygote.cafe/*
-// @match        https://shellshockers.best/*
-// @match        https://eggboy.me/*
-// @match        https://algebra.monster/*
-// @match        https://combateggs.com/*
-// @match        https://deathegg.life/*
-// @match        https://eggbattle.com/*
-// @match        https://egggames.best/*
-// @match        https://eggshock.com/*
-// @match        https://eggshock.me/*
-// @match        https://eggshock.net/*
-// @match        https://eggshooter.best/*
-// @match        https://eggshooter.com/*
-// @match        https://eggwarfare.com/*
-// @match        https://eggwars.io/*
-// @match        https://scrambled.best/*
-// @match        https://shellplay.live/*
-// @match        https://shellshock.guru/*
-// @match        https://shellshockers.ca/*
-// @match        https://shellshockers.today/*
-// @match        https://shellshockers.website/*
-// @match        https://shellshockers.wiki/*
-// @match        https://yolk.monster/*
+// @match        *://*.shellshock.io/*
+// @match        *://*.algebra.best/*
+// @match        *://*.algebra.vip/*
+// @match        *://*.biologyclass.club/*
+// @match        *://*.deadlyegg.com/*
+// @match        *://*.deathegg.world/*
+// @match        *://*.eggboy.club/*
+// @match        *://*.eggboy.xyz/*
+// @match        *://*.eggcombat.com/*
+// @match        *://*.egg.dance/*
+// @match        *://*.eggfacts.fun/*
+// @match        *://*.egghead.institute/*
+// @match        *://*.eggisthenewblack.com/*
+// @match        *://*.eggsarecool.com/*
+// @match        *://*.geometry.best/*
+// @match        *://*.geometry.monster/*
+// @match        *://*.geometry.pw/*
+// @match        *://*.geometry.report/*
+// @match        *://*.hardboiled.life/*
+// @match        *://*.hardshell.life/*
+// @match        *://*.humanorganising.org/*
+// @match        *://*.mathactivity.xyz/*
+// @match        *://*.mathactivity.club/*
+// @match        *://*.mathdrills.info/*
+// @match        *://*.mathdrills.life/*
+// @match        *://*.mathfun.rocks/*
+// @match        *://*.mathgames.world/*
+// @match        *://*.math.international/*
+// @match        *://*.mathlete.fun/*
+// @match        *://*.mathlete.pro/*
+// @match        *://*.overeasy.club/*
+// @match        *://*.risenegg.com/*
+// @match        *://*.scrambled.tech/*
+// @match        *://*.scrambled.today/*
+// @match        *://*.scrambled.us/*
+// @match        *://*.scrambled.world/*
+// @match        *://*.shellshockers.club/*
+// @match        *://*.shellshockers.life/*
+// @match        *://*.shellshockers.site/*
+// @match        *://*.shellshockers.us/*
+// @match        *://*.shellshockers.world/*
+// @match        *://*.shellshockers.xyz/*
+// @match        *://*.shellsocks.com/*
+// @match        *://*.softboiled.club/*
+// @match        *://*.urbanegger.com/*
+// @match        *://*.violentegg.club/*
+// @match        *://*.violentegg.fun/*
+// @match        *://*.yolk.best/*
+// @match        *://*.yolk.life/*
+// @match        *://*.yolk.rocks/*
+// @match        *://*.yolk.tech/*
+// @match        *://*.yolk.quest/*
+// @match        *://*.yolk.today/*
+// @match        *://*.zygote.cafe/*
+// @match        *://*.shellshockers.best/*
+// @match        *://*.eggboy.me/*
+// @match        *://*.algebra.monster/*
+// @match        *://*.combateggs.com/*
+// @match        *://*.deathegg.life/*
+// @match        *://*.eggbattle.com/*
+// @match        *://*.egggames.best/*
+// @match        *://*.eggshock.com/*
+// @match        *://*.eggshock.me/*
+// @match        *://*.eggshock.net/*
+// @match        *://*.eggshooter.best/*
+// @match        *://*.eggshooter.com/*
+// @match        *://*.eggwarfare.com/*
+// @match        *://*.eggwars.io/*
+// @match        *://*.scrambled.best/*
+// @match        *://*.shellgame.me/*
+// @match        *://*.shellplay.live/*
+// @match        *://*.shellshock.guru/*
+// @match        *://*.shellshockers.ca/*
+// @match        *://*.shellshockers.today/*
+// @match        *://*.shellshockers.website/*
+// @match        *://*.shellshockers.wiki/*
+// @match        *://*.yolk.monster/*
 // @run-at       document-start
 // @grant        none
 // ==/UserScript==
@@ -105,7 +102,7 @@
   const ART = "https://raw.githubusercontent.com/Foggier01/Blossom-V3-Fix-by-Foggier/main/";
   const css = document.createElement("style");
   css.id = "blossom-v4-style";
-  css.dataset.version = "4.0.10";
+  css.dataset.version = "4.0.11";
   css.textContent = `
     /* The game paints its UI with --ss-* colours, so most of the theme is just new values for them.
        html:root outranks the game's :root, so these win even before the style moves into <body>. */
@@ -720,38 +717,40 @@
     html #ssb-stats-panel :is(.ssb-body, .ssb-hist-list, .ssb-dd-list, .ssb-prog)::-webkit-scrollbar-thumb { background: rgb(249 181 181 / .36); }
     html #ssb-stats-panel :is(.ssb-body, .ssb-hist-list, .ssb-dd-list, .ssb-prog)::-webkit-scrollbar-thumb:hover { background: rgb(249 181 181 / .64); }
 
-    /* Better HUD dialogs, toasts, tooltip, changelog & welcome guide */
+    /* Better HUD dialogs, toasts, tooltip, changelog & welcome guide; Crosshair Mod on its own uses the same windows
+       under #ssch-* ids */
     html #ssb-dialog-overlay,
+    html #ssch-dialog-overlay,
     html #ssb-changelog-overlay,
     html #ssb-intro-overlay { background: rgb(18 4 10 / .68); }
-    html #ssb-dialog-panel {
+    html :is(#ssb-dialog-panel, #ssch-dialog-panel) {
       border-color: var(--bv-pink);
       background: var(--bv-art-dim) center / cover no-repeat;
     }
-    html #ssb-dialog-panel .ssb-dlg-title { text-shadow: 3px 3px 0 rgb(0 0 0 / .6); }
-    html #ssb-dialog-panel .ssb-dlg-input,
-    html #ssb-dialog-panel .ssb-restore-profile select {
+    html :is(#ssb-dialog-panel, #ssch-dialog-panel) .ssb-dlg-title { text-shadow: 3px 3px 0 rgb(0 0 0 / .6); }
+    html :is(#ssb-dialog-panel, #ssch-dialog-panel) .ssb-dlg-input,
+    html :is(#ssb-dialog-panel, #ssch-dialog-panel) .ssb-restore-profile select {
       border-color: var(--bv-edge-hi);
       background: rgb(18 5 11 / .88);
       color: var(--bv-ink);
     }
-    html #ssb-dialog-panel .ssb-dlg-list li,
-    html #ssb-dialog-panel .ssb-restore-group {
+    html :is(#ssb-dialog-panel, #ssch-dialog-panel) .ssb-dlg-list li,
+    html :is(#ssb-dialog-panel, #ssch-dialog-panel) .ssb-restore-group {
       background: rgb(22 6 14 / .82);
       border: 1px solid var(--bv-edge);
       color: var(--bv-ink);
     }
-    html #ssb-dialog-panel .ssb-dlg-btn { box-shadow: 3.4px 3.4px 0 0 rgb(0 0 0 / .45), var(--i1) -2.1px -3.2px 2.1px 0 inset, var(--i2) 0 3.2px 4.2px 0 inset; }
-    html #ssb-dialog-panel .ssb-dlg-blue { --c: #8a2c4f; --b: var(--bv-pink); --i1: #5b1730; --i2: #c4547d; }
-    html #ssb-dialog-panel .ssb-dlg-yolk { --c: var(--bv-accent-solid); --b: var(--bv-accent-edge); --i1: #b53463; --i2: #ffa6c7; }
-    html #ssb-toast-stack .ssb-toast {
+    html :is(#ssb-dialog-panel, #ssch-dialog-panel) .ssb-dlg-btn { box-shadow: 3.4px 3.4px 0 0 rgb(0 0 0 / .45), var(--i1) -2.1px -3.2px 2.1px 0 inset, var(--i2) 0 3.2px 4.2px 0 inset; }
+    html :is(#ssb-dialog-panel, #ssch-dialog-panel) .ssb-dlg-blue { --c: #8a2c4f; --b: var(--bv-pink); --i1: #5b1730; --i2: #c4547d; }
+    html :is(#ssb-dialog-panel, #ssch-dialog-panel) .ssb-dlg-yolk { --c: var(--bv-accent-solid); --b: var(--bv-accent-edge); --i1: #b53463; --i2: #ffa6c7; }
+    html :is(#ssb-toast-stack, #ssch-toast-stack) .ssb-toast {
       border-color: var(--bv-pink);
       background: rgb(28 7 16 / .94);
       color: var(--bv-ink);
     }
-    html #ssb-toast-stack .ssb-toast-error { background: #470d1f; border-color: #ff6b8b; color: #ffd6e0; }
-    html #ssb-toast-stack .ssb-toast-code { background: rgb(0 0 0 / .4); color: var(--bv-pink-light); }
-    html #ssb-global-tooltip {
+    html :is(#ssb-toast-stack, #ssch-toast-stack) .ssb-toast-error { background: #470d1f; border-color: #ff6b8b; color: #ffd6e0; }
+    html :is(#ssb-toast-stack, #ssch-toast-stack) .ssb-toast-code { background: rgb(0 0 0 / .4); color: var(--bv-pink-light); }
+    html :is(#ssb-global-tooltip, #ssch-global-tooltip) {
       background: rgb(24 6 14 / .95) !important;
       color: var(--bv-ink) !important;
       border-color: var(--bv-pink) !important;
