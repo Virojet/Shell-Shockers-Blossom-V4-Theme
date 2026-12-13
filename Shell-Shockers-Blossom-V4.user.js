@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Blossom V4 Theme
 // @namespace    blossom-v4.shellshock.theme
-// @version      4.0.11
+// @version      4.0.12
 // @description  Revamped Blossom V3 for today's Shell Shockers: black and pink menus over cherry blossom art, a pink HUD and "You blossomed" kill messages. CSS only.
 // @author       Virojet (Blossom V2 and V3 by ThatOneGuySS)
 // @license      MIT
@@ -102,7 +102,7 @@
   const ART = "https://raw.githubusercontent.com/Foggier01/Blossom-V3-Fix-by-Foggier/main/";
   const css = document.createElement("style");
   css.id = "blossom-v4-style";
-  css.dataset.version = "4.0.11";
+  css.dataset.version = "4.0.12";
   css.textContent = `
     /* The game paints its UI with --ss-* colours, so most of the theme is just new values for them.
        html:root outranks the game's :root, so these win even before the style moves into <body>. */
@@ -296,6 +296,26 @@
     .option-box li:hover { background: rgb(241 241 241 / .5); }
     .changelog_content { color: #fff; background: transparent; }
     #feedback_panel p, #feedback_panel li, .load_message { color: #fff; }
+
+    /* ---------- Friends list (game 1.2) ---------- */
+    /* The game stripes rows with --ss-blue4/--ss-blue3 (pink and white here), so white names vanished on the white rows.
+       Rows become dark glass in two shades, like the rest of the theme's panels. */
+    #friendsPopup .friends-table th { background: var(--bv-wine); color: var(--bv-pink-light); }
+    #friendsPopup .friend-row { background: rgb(24 6 14 / .78); color: var(--bv-ink); }
+    #friendsPopup .friend-row:nth-child(2n) { background: rgb(60 16 34 / .78); }
+    #friendsPopup .friend-row:hover:not(.friend-row-empty) { color: var(--bv-pink); }
+    #friendsPopup .friends-table-wrap { border: 1px solid var(--bv-edge); }
+    #friendsPopup .friend-dot { background: #6e5560; }
+    #friendsPopup .friend-dot.is-online { background: #4caf50; }
+    #friendsPopup .friend-remove { color: #ff7a95; }
+    #friendsPopup .friend-enter.is-ask, #friendsPopup .friend-muted, .friend-invite-block { color: var(--bv-pink); }
+    #friendsPopup .friends-tabs > .selected { background: var(--bv-pink); color: var(--bv-wine); }
+    #friendsPopup .friends-tab-star { color: var(--bv-pink); }
+    #friendsPopup .friend-code-panel { background: var(--bv-glass); border: 1px solid var(--bv-edge); }
+    #friendsPopup .friend-code-panel h5, #friendsPopup .friend-display-name h5 { color: var(--bv-pink-light); }
+    #friendsPopup .friends-status, #friendsPopup .friends-anon-nudge { color: var(--bv-ink); }
+    .friend-invite-row, .friend-invite-toast { background: var(--bv-glass-hi); border-color: var(--bv-pink); color: var(--bv-ink); }
+    .friend-invite-chip { background: var(--bv-wine); }
 
     /* ---------- Settings ---------- */
     .ss_keybind { color: #fff; background: transparent; }
